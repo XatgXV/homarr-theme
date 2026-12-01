@@ -98,3 +98,25 @@ li.mantine-Paper-root>.mantine-Group-root{align-items:center!important}
 /* logo crabe Homarr en bleu */
 img[src*="/logo/logo"]{filter:hue-rotate(190deg) saturate(1.1)}
 img[src*="%2Flogo%2Flog"]{filter:hue-rotate(190deg) saturate(1.1)}
+
+/* ===== Tableau de bord : tout en verre bleu, texte clair (v4) ===== */
+.board-grid-item-content:not(:has(>[class*="item_containerCard"])){--mantine-color-text:#eaf7ff;--mantine-color-dimmed:rgba(234,247,255,.72);--mantine-color-body:transparent;color:#eaf7ff;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.06))!important;border:1px solid rgba(255,255,255,.3)!important;box-shadow:0 18px 40px -18px rgba(0,25,45,.6),inset 0 1px 0 rgba(255,255,255,.4)!important}
+.board-grid-item-content:not(:has(>[class*="item_containerCard"])):hover{box-shadow:0 26px 50px -18px rgba(0,25,45,.7),inset 0 1px 0 rgba(255,255,255,.5)!important}
+.board-grid-item-content :where(th,td){color:#eaf7ff;vertical-align:middle}
+.board-grid-item-content th,.board-grid-item-content .homarr-data-table th,.board-grid-item-content thead tr{background:rgba(255,255,255,.12)!important;color:#eaf7ff!important;border-bottom:1px solid rgba(255,255,255,.2)}
+.board-grid-item-content :where(td){border-bottom:1px solid rgba(255,255,255,.12)}
+.board-grid-item-content :where(tr):hover td{background:rgba(255,255,255,.1)}
+.board-grid-item-content .mantine-Badge-root{color:#bfe6ff!important}
+.board-grid-item-content .mantine-Progress-root{background:rgba(255,255,255,.16)!important}
+.board-grid-item-content .mantine-Paper-root:not(.board-grid-item-content){background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.2)}
+.board-grid-item-content .mantine-Button-root{background:linear-gradient(135deg,#1f86d6,#38a0e8)!important;color:#fff!important}
+.board-grid-item-content .mantine-Button-root:hover{background:#1b73bb!important}
+.board-grid-item-content .mantine-Input-input{background:rgba(255,255,255,.14)!important;color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+.calendar-wrapper .mantine-Calendar-weekdaysRow,.calendar-wrapper .mantine-Calendar-weekday{color:rgba(234,247,255,.7)!important}
+.calendar-wrapper .mantine-Calendar-day{color:#eaf7ff}
+.calendar-wrapper .mantine-Calendar-day:hover{background:rgba(255,255,255,.18)!important}
+.calendar-wrapper .mantine-Calendar-day[data-today]{background:#1f86d6!important;color:#fff!important}
+.calendar-wrapper .mantine-Calendar-day[data-weekend]:not([data-today]){color:#8fd3ff}
+.calendar-wrapper .mantine-Calendar-calendarHeaderControl{background:rgba(255,255,255,.14)!important;color:#eaf7ff!important}
+.calendar-wrapper .mantine-Calendar-calendarHeaderLevel{color:#eaf7ff}
+.board-grid-item-content :where(.mantine-Text-root,.mantine-Title-root){color:inherit}
