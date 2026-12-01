@@ -144,3 +144,12 @@ img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:brightness(0) invert(1) 
 .board-grid-item-content thead th{background:transparent!important;border:0!important;box-shadow:none!important;color:#eaf7ff!important;font-weight:600!important;text-align:left;vertical-align:middle;white-space:nowrap}
 .board-grid-item-content table{border-collapse:separate!important;border-spacing:0!important}
 .board-grid-item-content [class*="datatable-header"],.board-grid-item-content [class*="datatable-scroll-area"] thead{background:transparent!important}
+
+/* panneaux d'édition (tuiles, widgets, apps) : fond bleu foncé opaque */
+[class*="panel_surface"]{background:linear-gradient(160deg,#0f4a72 0%,#0a3454 100%)!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:22px!important;color:#eaf7ff!important;box-shadow:0 28px 70px -14px rgba(0,12,28,.85)!important;opacity:1!important}
+[class*="panel_footer"]{background:#0a3454!important;border-top:1px solid rgba(255,255,255,.18)!important}
+dialog[class*="panel_root"]{background:transparent!important}
+dialog[class*="panel_root"]::backdrop{background:rgba(2,18,34,.6)!important;backdrop-filter:blur(3px)}
+[class*="panel_surface"] .mantine-Paper-root,[class*="panel_surface"] [class*="Card"]{background:rgba(255,255,255,.07)!important}
+[class*="panel_surface"] input,[class*="panel_surface"] textarea,[class*="panel_surface"] .mantine-Input-input,[class*="panel_surface"] .mantine-InputWrapper-root [class*="Input"]{background:rgba(5,30,52,.85)!important;color:#eaf7ff!important}
+[class*="widget-hover-overlay_panel"]{background:#0a3454!important}
