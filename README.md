@@ -82,6 +82,10 @@ Issues and pull requests are welcome &mdash; especially screenshots of widgets t
 
 This is an unofficial community theme, not affiliated with the Homarr project.
 
+## Credits
+
+Designed by [XatgXV](https://github.com/XatgXV), **featuring [Claude](https://claude.ai) by Anthropic** as the co-designer and CSS pair-programmer.
+
 ## License
 
 [MIT](LICENSE)
