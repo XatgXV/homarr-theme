@@ -169,3 +169,7 @@ button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f
 .mantine-Spotlight-content .mantine-Tabs-tab,.mantine-Spotlight-content [class*="Tab"]{padding:6px 8px!important;font-size:12px!important;white-space:nowrap}
 .mantine-Spotlight-actionsList{padding:6px 8px 8px!important}
 .mantine-Spotlight-action{padding:9px 12px!important;border-radius:12px!important;font-size:14px!important}
+
+/* titre des tuiles (ex. BLOC-NOTES) : pastille bleue verre, texte clair */
+[class*="widget-card-shell_title"]{background:linear-gradient(135deg,rgba(31,134,214,.85),rgba(56,160,232,.7))!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;box-shadow:0 2px 8px -3px rgba(0,40,80,.5)!important;backdrop-filter:blur(6px)}
+[class*="widget-card-shell_title"] .mantine-Badge-label,[class*="widget-card-shell_title"] span{color:#fff!important;background:transparent!important}
