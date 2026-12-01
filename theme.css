@@ -416,3 +416,16 @@ html[data-mantine-color-scheme="light"] .media-server-widget-table th,html[data-
 html[data-mantine-color-scheme="light"] body .board-grid-item-content [class*="item_itemCard"][class*="item_itemCard"][class*="item_itemCard"]{background:rgba(238,245,251,.94)!important;border:1px solid rgba(40,110,170,.22)!important}
 html[data-mantine-color-scheme="light"] body .board-grid-item-content [class*="item_containerCard"][class*="item_containerCard"][class*="item_containerCard"]{background:rgba(204,223,240,.94)!important;border:1px solid rgba(40,110,170,.32)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)!important}
 html[data-mantine-color-scheme="light"] body .board-grid-item-content [class*="item_containerCard"] .board-grid-item-content{background:rgba(232,242,250,.96)!important}
+
+/* light v3 */
+html[data-mantine-color-scheme="light"] body .cm-editor,html[data-mantine-color-scheme="light"] body .cm-editor .cm-scroller,html[data-mantine-color-scheme="light"] body .cm-editor .cm-content{background:rgba(240,247,252,.97)!important}
+html[data-mantine-color-scheme="light"] body .cm-editor{border:1px solid rgba(40,110,170,.35)!important}
+html[data-mantine-color-scheme="light"] body .cm-editor .cm-gutters{background:rgba(214,230,243,.95)!important;color:#3d5f7c!important;border-right:1px solid rgba(40,110,170,.25)!important}
+html[data-mantine-color-scheme="light"] body .cm-editor .cm-content,html[data-mantine-color-scheme="light"] body .cm-editor .cm-line{color:#0a2540!important;caret-color:#0a2540!important}
+html[data-mantine-color-scheme="light"] body .cm-editor .cm-activeLine{background:rgba(31,134,214,.10)!important}
+html[data-mantine-color-scheme="light"] body .cm-editor .cm-selectionBackground{background:rgba(31,134,214,.28)!important}
+html[data-mantine-color-scheme="light"] body [class*="custom-widget-form_previewCanvas"][class*="custom-widget-form_previewCanvas"]{background:rgba(205,223,240,.92)!important;border:1px solid rgba(40,110,170,.3)!important}
+html[data-mantine-color-scheme="light"] body .mantine-Switch-track{background:rgba(40,110,170,.22)!important;border:1px solid rgba(40,110,170,.45)!important}
+html[data-mantine-color-scheme="light"] body .mantine-Switch-input:checked+.mantine-Switch-track{background:#1f86d6!important;border-color:#1b73bb!important}
+html[data-mantine-color-scheme="light"] body .mantine-Switch-thumb{background:#f4f9fd!important;border:1px solid rgba(40,110,170,.5)!important}
+html[data-mantine-color-scheme="light"] body .mantine-SegmentedControl-indicator{background:rgba(244,249,253,.95)!important;border:1px solid rgba(40,110,170,.3)!important}
