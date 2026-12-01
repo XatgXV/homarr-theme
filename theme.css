@@ -153,3 +153,8 @@ dialog[class*="panel_root"]::backdrop{background:rgba(2,18,34,.6)!important;back
 [class*="panel_surface"] .mantine-Paper-root,[class*="panel_surface"] [class*="Card"]{background:rgba(255,255,255,.07)!important}
 [class*="panel_surface"] input,[class*="panel_surface"] textarea,[class*="panel_surface"] .mantine-Input-input,[class*="panel_surface"] .mantine-InputWrapper-root [class*="Input"]{background:rgba(5,30,52,.85)!important;color:#eaf7ff!important}
 [class*="widget-hover-overlay_panel"]{background:#0a3454!important}
+
+/* bouton Modifier des sections en mode édition : pilule bleue unie */
+button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f86d6,#38a0e8)!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;color:#fff!important;box-shadow:0 4px 12px -4px rgba(0,40,80,.6)!important;outline:0!important}
+[class*="container-menu_editSection"],[class*="container-menu_editLabel"],button[class*="container-menu_editButton"] .mantine-Button-inner,button[class*="container-menu_editButton"] .mantine-Button-label{background:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;outline:0!important}
+[class*="container-menu_editButton"] svg{color:#fff!important;stroke:#fff!important}
