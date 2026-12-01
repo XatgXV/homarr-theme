@@ -137,3 +137,10 @@ img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:brightness(0) invert(1) 
 
 /* panneau d'édition de tuile : fond opaque et lisible */
 [class*="widget-hover-overlay_panel"]{background:rgba(9,44,70,.97)!important;backdrop-filter:blur(24px) saturate(150%)!important;-webkit-backdrop-filter:blur(24px) saturate(150%)!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:22px!important;color:#eaf7ff!important;box-shadow:0 24px 60px -16px rgba(0,15,30,.75)!important}
+
+/* barres de titre des tableaux : un seul fond, un seul trait, alignées */
+.board-grid-item-content thead{background:transparent!important;border:0!important}
+.board-grid-item-content thead tr{background:rgba(255,255,255,.13)!important;border:0!important;box-shadow:inset 0 -1px 0 rgba(255,255,255,.28)!important}
+.board-grid-item-content thead th{background:transparent!important;border:0!important;box-shadow:none!important;color:#eaf7ff!important;font-weight:600!important;text-align:left;vertical-align:middle;white-space:nowrap}
+.board-grid-item-content table{border-collapse:separate!important;border-spacing:0!important}
+.board-grid-item-content [class*="datatable-header"],.board-grid-item-content [class*="datatable-scroll-area"] thead{background:transparent!important}
