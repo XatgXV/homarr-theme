@@ -38,7 +38,9 @@
 
 3. Clique sur **Sauvegarder le thème**, puis recharge la page.
 
-> **Astuce : fige une version.** <code>@main</code> suit toujours les dernières modifications (le cache du CDN peut durer quelques heures). Pour un rendu stable, utilise un tag ou un commit, par exemple <code>@v1.0.0</code>.
+> **Astuce : fige une version.** <code>@main</code> suit toujours les dernières modifications (le cache du CDN peut durer quelques heures). Pour un rendu stable, utilise un tag ou un commit, par exemple <code>@v1.0.1</code>.
+
+Une version minifiée (même rendu, fichier plus léger) est aussi disponible : <code>https://cdn.jsdelivr.net/gh/XatgXV/homarr-theme@v1.0.1/theme.min.css</code>
 
 ### Réglages recommandés
 
