@@ -187,3 +187,12 @@ button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f
 [class*="panel_surface"] .mantine-InputWrapper-description,[class*="panel_surface"] .mantine-Switch-description{color:rgba(234,247,255,.72)!important}
 [class*="panel_surface"] .mantine-InputWrapper-error,[class*="panel_surface"] a{color:#8fd0ff!important}
 [class*="panel_surface"] .mantine-Input-input,[class*="panel_surface"] .mantine-PillsInput-input,[class*="panel_surface"] .mantine-NumberInput-input,[class*="panel_surface"] .mantine-Select-input{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.22)!important;color:#eaf7ff!important}
+
+/* correctif final : plus aucun bloc sombre derrière libellés, descriptions, interrupteurs et conteneurs de champs */
+html body .mantine-InputWrapper-label,html body .mantine-InputWrapper-description,html body .mantine-InputWrapper-error,html body .mantine-Input-wrapper,html body .mantine-Input-section,html body .mantine-Switch-input,html body .mantine-Checkbox-input[type="checkbox"]:not(:checked),html body .mantine-Switch-body,html body .mantine-Switch-labelWrapper,html body .mantine-Switch-label,html body .mantine-Switch-description,html body .mantine-PillsInput-wrapper,html body .mantine-PillsInputField-field,html body .mantine-NumberInput-wrapper{background:transparent!important;background-image:none!important;border-color:transparent!important;box-shadow:none!important}
+html body .mantine-PillsInput-input,html body .mantine-Input-input,html body .mantine-NumberInput-input,html body .mantine-Select-input,html body .mantine-TextInput-input{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.24)!important;color:#eaf7ff!important;box-shadow:none!important}
+html body .mantine-PillsInputField-field{border:0!important}
+html body .mantine-Switch-input{border:0!important;outline:0!important}
+html body [class*="panel_surface"] [class*="widget-edit-modal_switchOption"]{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.15)!important}
+html body [class*="panel_footer"] input,html body [class*="panel_footer"] .mantine-Input-input{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:999px!important;text-align:center}
+html body [class*="panel_footer"] [class*="Input-wrapper"],html body [class*="panel_footer"] [class*="NumberInput"]{background:transparent!important}
