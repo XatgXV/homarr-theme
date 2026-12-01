@@ -158,3 +158,14 @@ dialog[class*="panel_root"]::backdrop{background:rgba(2,18,34,.6)!important;back
 button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f86d6,#38a0e8)!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;color:#fff!important;box-shadow:0 4px 12px -4px rgba(0,40,80,.6)!important;outline:0!important}
 [class*="container-menu_editSection"],[class*="container-menu_editLabel"],button[class*="container-menu_editButton"] .mantine-Button-inner,button[class*="container-menu_editButton"] .mantine-Button-label{background:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;outline:0!important}
 [class*="container-menu_editButton"] svg{color:#fff!important;stroke:#fff!important}
+
+/* recherche (Spotlight) : centrée, plus compacte, sans débordement */
+.mantine-Spotlight-content{width:min(640px,calc(100vw - 32px))!important;max-width:640px!important;margin-inline:auto!important;max-height:min(560px,72vh)!important;border-radius:24px!important;overflow:hidden!important}
+.mantine-Spotlight-inner{padding-inline:16px!important;justify-content:center!important}
+.mantine-Spotlight-search{font-size:15px!important;height:46px!important;min-width:0!important;text-overflow:ellipsis!important;padding-right:12px!important}
+.mantine-Spotlight-search::placeholder{text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.mantine-Spotlight-content [class*="Input-wrapper"],.mantine-Spotlight-content .mantine-Input-wrapper{min-width:0!important}
+.mantine-Spotlight-content [class*="tabs"],.mantine-Spotlight-content .mantine-Tabs-list{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:2px!important}
+.mantine-Spotlight-content .mantine-Tabs-tab,.mantine-Spotlight-content [class*="Tab"]{padding:6px 8px!important;font-size:12px!important;white-space:nowrap}
+.mantine-Spotlight-actionsList{padding:6px 8px 8px!important}
+.mantine-Spotlight-action{padding:9px 12px!important;border-radius:12px!important;font-size:14px!important}
