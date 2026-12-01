@@ -120,3 +120,6 @@ img[src*="%2Flogo%2Flog"]{filter:hue-rotate(190deg) saturate(1.1)}
 .calendar-wrapper .mantine-Calendar-calendarHeaderControl{background:rgba(255,255,255,.14)!important;color:#eaf7ff!important}
 .calendar-wrapper .mantine-Calendar-calendarHeaderLevel{color:#eaf7ff}
 .board-grid-item-content :where(.mantine-Text-root,.mantine-Title-root){color:inherit}
+
+/* cartes internes (bordure blanche Homarr) */
+[class*="item_itemCard"]{border-color:transparent!important;box-shadow:none!important}
