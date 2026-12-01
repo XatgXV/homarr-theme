@@ -1,0 +1,96 @@
+/* Homarr Liquid Glass - Hugo */
+:root,:root[data-mantine-color-scheme]{--hg-ink:#0d2b3d;--hg-dim:#4f6f82;--hg-blur:18px;--hg-ease:cubic-bezier(.2,.8,.2,1);--mantine-primary-color-filled:#1f86d6!important;--mantine-primary-color-filled-hover:#1b73bb!important;--mantine-primary-color-light:rgba(56,189,248,.16)!important;--mantine-primary-color-light-hover:rgba(56,189,248,.26)!important;--mantine-primary-color-light-color:#8fd3ff!important;--mantine-primary-color-contrast:#fff!important;--mantine-primary-color-4:#61b6f0!important;--mantine-primary-color-5:#38a0e8!important;--mantine-primary-color-6:#1f86d6!important;--mantine-primary-color-7:#1b73bb!important;--mantine-color-anchor:#8fd3ff!important}
+:root,:root[data-mantine-color-scheme]{--mantine-color-dark-3:rgba(255,255,255,.3)!important;--mantine-color-dark-4:rgba(255,255,255,.22)!important;--mantine-color-dark-5:rgba(255,255,255,.14)!important;--mantine-color-dark-6:rgba(255,255,255,.08)!important;--mantine-color-dark-7:rgba(255,255,255,.06)!important;--mantine-color-dark-8:rgba(255,255,255,.05)!important;--mantine-color-dark-9:rgba(10,45,70,.6)!important;--mantine-color-red-0:#e3f3ff!important;--mantine-color-red-1:#bfe6ff!important;--mantine-color-red-2:#8fd3ff!important;--mantine-color-red-3:#61b6f0!important;--mantine-color-red-4:#61b6f0!important;--mantine-color-red-5:#38a0e8!important;--mantine-color-red-6:#1f86d6!important;--mantine-color-red-7:#1b73bb!important;--mantine-color-red-8:#1b73bb!important;--mantine-color-red-9:#175e99!important;--mantine-color-error:#8fd3ff!important}
+html{scrollbar-gutter:stable}
+html,body{min-height:100%}
+body{background-color:#0a3550!important;background-image:radial-gradient(1100px 700px at 12% 8%,rgba(56,189,248,.55),transparent 60%),radial-gradient(900px 700px at 88% 14%,rgba(20,184,166,.45),transparent 60%),radial-gradient(1000px 800px at 70% 92%,rgba(14,116,144,.6),transparent 60%),radial-gradient(800px 600px at 8% 88%,rgba(99,102,241,.35),transparent 60%)!important;background-attachment:fixed!important;background-repeat:no-repeat!important}
+.mantine-AppShell-root,.mantine-AppShell-main{background:transparent!important}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+body::before{width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:radial-gradient(circle,rgba(125,235,255,.55),transparent 65%);animation:hgA 26s ease-in-out infinite alternate}
+body::after{width:42vmax;height:42vmax;right:-10vmax;bottom:-12vmax;background:radial-gradient(circle,rgba(45,212,191,.5),transparent 65%);animation:hgB 32s ease-in-out infinite alternate}
+@keyframes hgA{to{transform:translate(14vmax,10vmax) scale(1.15)}}
+@keyframes hgB{to{transform:translate(-12vmax,-8vmax) scale(1.2)}}
+*{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.4) transparent}
+.mantine-AppShell-header,header{top:8px!important;left:5px!important;right:5px!important;width:auto!important;border-radius:999px!important;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.07))!important;backdrop-filter:blur(22px) saturate(170%)!important;-webkit-backdrop-filter:blur(22px) saturate(170%)!important;border:1px solid rgba(255,255,255,.35)!important;box-shadow:0 12px 34px -12px rgba(0,25,45,.6),inset 0 1px 0 rgba(255,255,255,.5)!important}
+aside,.mantine-AppShell-aside,.mantine-AppShell-navbar{top:64px!important;height:calc(100dvh - 80px)!important;margin:0 14px!important;border-radius:30px!important;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.07))!important;backdrop-filter:blur(24px) saturate(170%)!important;-webkit-backdrop-filter:blur(24px) saturate(170%)!important;border:1px solid rgba(255,255,255,.35)!important;box-shadow:0 24px 60px -18px rgba(0,25,45,.65),inset 0 1px 0 rgba(255,255,255,.55)!important}
+aside{margin:0!important;margin-top:8px!important}
+aside [class*="section-grid_viewport"]{transform:scale(.92);transform-origin:50% 0}
+aside:first-of-type{transform:translateX(10px)}
+aside:last-of-type:not(:first-of-type){transform:translateX(-10px)}
+.mantine-AppShell-navbar{top:80px!important;height:calc(100dvh - 96px)!important;margin:0 0 0 5px!important}
+.board-grid-item-content:has(>[class*="item_containerCard"]){--mantine-color-text:#eaf7ff;--mantine-color-dimmed:rgba(234,247,255,.7);color:#eaf7ff;background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.04))!important;backdrop-filter:blur(22px) saturate(150%)!important;-webkit-backdrop-filter:blur(22px) saturate(150%)!important;border:1px solid rgba(255,255,255,.28)!important;border-radius:34px!important;box-shadow:0 26px 60px -22px rgba(0,20,40,.65),inset 0 1px 0 rgba(255,255,255,.4)!important}
+.board-grid-item-content:has(>[data-board-container-collapsed]){background:transparent!important;backdrop-filter:none!important;box-shadow:none!important}
+.board-grid-item-content:not(:has(>[class*="item_containerCard"])){--mantine-color-text:var(--hg-ink);--mantine-color-dimmed:var(--hg-dim);--mantine-color-body:transparent;color:var(--hg-ink);position:relative;overflow:hidden;background:linear-gradient(150deg,rgba(255,255,255,.8),rgba(255,255,255,.5))!important;backdrop-filter:blur(var(--hg-blur)) saturate(170%)!important;-webkit-backdrop-filter:blur(var(--hg-blur)) saturate(170%)!important;border:1px solid rgba(255,255,255,.7)!important;border-radius:26px!important;box-shadow:0 18px 40px -16px rgba(3,30,50,.55),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.25)!important;transition:transform .35s var(--hg-ease),box-shadow .35s var(--hg-ease)}
+.board-grid-item-content:not(:has(>[class*="item_containerCard"])):hover{transform:translateY(-3px);box-shadow:0 26px 50px -16px rgba(3,30,50,.65),inset 0 1px 0 #fff!important}
+.clock-wrapper,.weather-wrapper,.calendar-wrapper,.app-wrapper{border-radius:24px!important}
+.board-grid-item-content :where(th,td){color:var(--hg-ink)}
+.board-grid-item-content th,.board-grid-item-content .homarr-data-table th,.board-grid-item-content thead tr{background:rgba(255,255,255,.55)!important;background-image:none!important;color:var(--hg-ink)!important;font-weight:700;border-bottom:1px solid rgba(13,43,61,.12)}
+.board-grid-item-content :where(td){border-bottom:1px solid rgba(13,43,61,.07)}
+.board-grid-item-content :where(tr):hover td{background:rgba(255,255,255,.4)}
+.board-grid-item-content .mantine-Badge-root{font-weight:700;color:var(--hg-ink)!important}
+.board-grid-item-content .mantine-Progress-root{background:rgba(13,43,61,.12)!important;border-radius:999px}
+.board-grid-item-content .mantine-Progress-section{border-radius:999px}
+.board-grid-item-content .mantine-Paper-root:not(.board-grid-item-content){background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.7);border-radius:18px}
+.board-grid-item-content .mantine-Button-root{background:#0c1a28!important;color:#fff!important;border:0;border-radius:999px;font-weight:600;transition:transform .25s var(--hg-ease),background .25s}
+.board-grid-item-content .mantine-Button-root:hover{background:#12304a!important;transform:translateY(-1px)}
+.board-grid-item-content .mantine-ActionIcon-root{border-radius:999px}
+.board-grid-item-content .mantine-Input-input{background:rgba(255,255,255,.6)!important;color:var(--hg-ink)!important;border-color:rgba(13,43,61,.15)!important}
+.calendar-wrapper .mantine-Calendar-weekdaysRow,.calendar-wrapper .mantine-Calendar-weekday{background:transparent!important;border:0!important;color:var(--hg-dim)!important;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.calendar-wrapper td{border:0!important;padding:2px!important}
+.calendar-wrapper .mantine-Calendar-day{width:30px!important;height:30px!important;min-width:0;margin:0 auto;display:flex;align-items:center;justify-content:center;padding:0!important;border-radius:999px!important;font-weight:600;color:var(--hg-ink);border:0!important;outline:0!important;transition:background .2s,transform .2s}
+.calendar-wrapper .mantine-Calendar-day:hover{background:rgba(31,134,214,.18)!important;transform:scale(1.08)}
+.calendar-wrapper .mantine-Calendar-day[data-today]{background:#0c1a28!important;color:#fff!important}
+.calendar-wrapper .mantine-Calendar-day[data-outside]{opacity:.35}
+.calendar-wrapper .mantine-Calendar-day[data-weekend]:not([data-today]){color:#c7364f}
+.calendar-wrapper .mantine-Calendar-calendarHeaderControl{border-radius:999px!important;background:rgba(13,43,61,.1)!important;color:var(--hg-ink)!important;border:0!important}
+.calendar-wrapper .mantine-Calendar-calendarHeaderLevel{font-weight:700;color:var(--hg-ink);border-radius:999px}
+.mantine-Input-input,.mantine-TextInput-input{background:rgba(255,255,255,.18)!important;backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.4)!important;border-radius:999px!important;color:#fff!important}
+.mantine-Input-input::placeholder{color:rgba(255,255,255,.7)}
+.mantine-Select-input,.mantine-NumberInput-input,.mantine-ColorInput-input{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:999px!important;color:#fff!important}
+.mantine-Popover-dropdown,.mantine-Menu-dropdown,.mantine-Modal-content,.mantine-Spotlight-content,.mantine-Select-dropdown{background:rgba(10,45,70,.92)!important;backdrop-filter:blur(22px) saturate(150%);color:#eaf7ff;border:1px solid rgba(255,255,255,.22)!important;border-radius:20px!important;box-shadow:0 24px 60px -16px rgba(0,15,30,.7)}
+.mantine-Modal-header{background:transparent!important}
+.mantine-Menu-item:hover,.mantine-Select-option:hover{background:rgba(255,255,255,.14)!important}
+.mantine-Notification-root{background:rgba(10,45,70,.92)!important;border-radius:18px!important;color:#eaf7ff}
+.cm-editor{background:rgba(4,24,40,.55)!important;border-radius:14px;overflow:hidden}
+.mantine-Button-root{border-radius:999px!important}
+.mantine-NavLink-root,.mantine-AppShell-navbar a{border-radius:14px!important}
+.mantine-Alert-root{border-radius:18px!important}
+.mantine-Badge-root{--badge-bg:var(--mantine-primary-color-light)!important;--badge-color:#bfe6ff!important}
+.mantine-SegmentedControl-root{background:rgba(255,255,255,.12)!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.2)}
+.mantine-SegmentedControl-indicator{background:rgba(255,255,255,.26)!important;border-radius:999px!important;box-shadow:none!important}
+.mantine-Tabs-tab{background:transparent!important;border-radius:999px!important}
+.mantine-Tabs-tab:hover,.mantine-Tabs-tab[data-active]{background:rgba(255,255,255,.14)!important}
+.mantine-Tabs-list:before{border-color:rgba(255,255,255,.2)!important}
+.mantine-Divider-root{border-color:rgba(255,255,255,.2)!important}
+.mantine-Slider-mark,.mantine-NumberInput-control,.mantine-Tabs-tab,[class*="layout-preview_canvas"],[class*="thumbnail_lane"]{border-color:rgba(255,255,255,.25)!important}
+.mantine-Slider-track:before{background:rgba(255,255,255,.2)!important}
+.mantine-Switch-input:not(:checked)+.mantine-Switch-track{background:rgba(255,255,255,.2)!important;border-color:rgba(255,255,255,.35)!important}
+.mantine-Accordion-control,.mantine-Accordion-panel{background:transparent!important;border-radius:22px}
+.mantine-Breadcrumbs-root{margin-bottom:8px}
+.mantine-ThemeIcon-root{background:rgba(56,189,248,.18)!important;color:#8fd3ff!important}
+.mantine-Kbd-root{background:rgba(255,255,255,.12)!important;color:#eaf7ff!important;border-color:rgba(255,255,255,.25)!important}
+.mantine-Fieldset-legend{background:transparent!important;display:inline-flex;align-items:center;gap:6px;color:#eaf7ff;font-weight:700;padding:0 8px}
+html body .mantine-Title-root{color:#eaf7ff!important}
+body:not(:has(.board-grid-item-content)) :where(.mantine-Paper-root,.mantine-Card-root):not(.mantine-Modal-content):not(.mantine-Popover-dropdown){background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.05))!important;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid rgba(255,255,255,.25)!important;border-radius:22px!important;box-shadow:0 18px 44px -18px rgba(0,25,45,.6),inset 0 1px 0 rgba(255,255,255,.35)!important}
+body:not(:has(.board-grid-item-content)) :where(.mantine-Fieldset-root,.mantine-Accordion-item){background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.05))!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:22px!important;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%)}
+body:not(:has(.board-grid-item-content)) .mantine-Table-table,body:not(:has(.board-grid-item-content)) .mantine-Table-thead,body:not(:has(.board-grid-item-content)) .mantine-Table-tr{background:transparent!important}
+body:not(:has(.board-grid-item-content)) .mantine-AppShell-main .mantine-Container-root{padding-top:20px}
+body:not(:has(.board-grid-item-content)) :where(.mantine-Button-root[data-variant="default"],.mantine-ActionIcon-root[data-variant="default"],.mantine-Button-root[data-variant="subtle"],.mantine-ActionIcon-root[data-variant="subtle"]){background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.3)!important;color:#eaf7ff!important}
+body:not(:has(.board-grid-item-content)) :where(.mantine-Button-root[data-variant="default"],.mantine-ActionIcon-root[data-variant="default"]):hover{background:rgba(255,255,255,.24)!important}
+body:not(:has(.board-grid-item-content)) :where(.mantine-Button-root,.mantine-ActionIcon-root):not([data-variant]){background:rgba(255,255,255,.14)!important}
+.mantine-AppShell-main .mantine-Container-root{max-width:1080px!important}
+.mantine-AppShell-main .mantine-Switch-track,.mantine-AppShell-main .mantine-Checkbox-input,.mantine-AppShell-main .mantine-Radio-radio{border-color:rgba(255,255,255,.35)!important}
+.mantine-AppShell-main .mantine-Button-root[data-variant="light"]{--button-bg:rgba(31,134,214,.25)!important;--button-hover:rgba(31,134,214,.4)!important;--button-color:#bfe6ff!important}
+.mantine-AppShell-main .mantine-Button-root[data-variant="light"] *{color:#bfe6ff!important}
+.mantine-AppShell-main .mantine-Button-root[data-variant="transparent"],.mantine-AppShell-main .mantine-Button-root[data-variant="subtle"],.mantine-AppShell-main .mantine-Button-root[data-variant="outline"]{color:#bfe6ff!important}
+.mantine-AppShell-main button svg,.mantine-AppShell-main .mantine-ActionIcon-root svg{color:#bfe6ff!important;stroke:#bfe6ff!important}
+.mantine-AppShell-main .mantine-Fieldset-root{background:rgba(255,255,255,.05)!important;background-image:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important}
+.mantine-AppShell-main .mantine-Paper-root .mantine-Paper-root,.mantine-AppShell-main .mantine-Card-root .mantine-Paper-root{background:rgba(255,255,255,.05)!important;background-image:none!important;backdrop-filter:none!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important}
+.mantine-AppShell-main [data-c="dimmed"],.mantine-AppShell-main .mantine-InputWrapper-description,.mantine-AppShell-main .mantine-Slider-markLabel{color:rgba(225,240,250,.78)!important}
+.mantine-AppShell-main div:has(>.mantine-Slider-root){background:none!important;border:0!important;box-shadow:none!important;padding:0 6px 8px!important}
+.mantine-AppShell-main .mantine-Slider-root{margin-top:10px}
+.mantine-AppShell-main .mantine-InputWrapper-label{margin-bottom:6px}
+.mantine-AppShell-main .mantine-Fieldset-root:has(>.mantine-Slider-root){border:0!important;background:none!important;padding:0 8px!important}
+.mantine-AppShell-main .mantine-Fieldset-root:has(>.mantine-Slider-root)>.mantine-Fieldset-legend{padding:0 0 10px!important;font-weight:600;font-size:14px;color:#eaf7ff}
+li.mantine-Paper-root>.mantine-Group-root{align-items:center!important}
+@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}*{transition:none!important}}
