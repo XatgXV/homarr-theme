@@ -208,3 +208,15 @@ html body [class*="panel_surface"][class*="panel_surface"][class*="panel_surface
 html body [class*="panel_surface"][class*="panel_surface"][class*="panel_surface"] .mantine-InputWrapper-required,html body [class*="panel_surface"][class*="panel_surface"][class*="panel_surface"] [class*="required"]{color:#8fd0ff!important}
 html body [class*="panel_surface"][class*="panel_surface"][class*="panel_surface"] .mantine-NumberInput-control{color:#eaf7ff!important}
 html body [class*="panel_surface"][class*="panel_surface"][class*="panel_surface"] .mantine-NumberInput-control:hover{background:rgba(255,255,255,.15)!important}
+
+/* création de widget : volet aperçu lisible (verre bleu foncé, texte clair, barre d'actions opaque) */
+html body [class*="custom-widget-form_previewPane"] [class*="actionBar"]{background:linear-gradient(160deg,#0f4a72,#0a3454)!important;border:1px solid rgba(255,255,255,.28)!important;backdrop-filter:none!important;opacity:1!important;box-shadow:0 14px 34px -14px rgba(0,12,28,.8)!important;color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"]{color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"] .mantine-Card-root{background:linear-gradient(150deg,rgba(15,74,114,.92),rgba(8,44,72,.95))!important;border:1px solid rgba(255,255,255,.22)!important;color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"] [class*="previewCanvas"]{background:rgba(4,28,50,.55)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:16px!important;color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"] [class*="previewCanvas"] .mantine-Paper-root{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.16)!important;color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"] p,html body [class*="custom-widget-form_previewPane"] label,html body [class*="custom-widget-form_previewPane"] h1,html body [class*="custom-widget-form_previewPane"] h2,html body [class*="custom-widget-form_previewPane"] h3,html body [class*="custom-widget-form_previewPane"] h4,html body [class*="custom-widget-form_previewPane"] span,html body [class*="custom-widget-form_previewPane"] .mantine-Text-root,html body [class*="custom-widget-form_previewPane"] .mantine-Title-root{color:#eaf7ff!important}
+html body [class*="custom-widget-form_previewPane"] code,html body [class*="custom-widget-form_previewPane"] pre,html body [class*="custom-widget-form_previewPane"] .mantine-Code-root{background:rgba(255,255,255,.1)!important;color:#d6f0ff!important;border:0!important}
+html body [class*="custom-widget-form_previewPane"] .mantine-Tabs-tab{color:#eaf7ff!important;background:transparent!important}
+html body [class*="custom-widget-form_previewPane"] .mantine-Tabs-tab[data-active]{background:rgba(255,255,255,.18)!important}
+html body [class*="custom-widget-form_previewPane"] .mantine-Badge-root{background:rgba(255,255,255,.14)!important}
