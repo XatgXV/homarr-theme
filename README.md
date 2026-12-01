@@ -1,5 +1,3 @@
-<p align="right"><b>English</b> | <a href="README.fr.md">Français</a></p>
-
 <h1 align="center">Homarr Glass</h1>
 <p align="center"><b>A blue liquid-glass theme for <a href="https://homarr.dev">Homarr</a> 2.x &mdash; with a full dark <i>and</i> light mode.</b></p>
 
@@ -54,10 +52,6 @@ In the same Theme editor:
 
 Use Homarr's own colour-scheme switch (your avatar menu, or the Light/Dark toggle in the theme editor). The theme follows it automatically &mdash; light mode only activates when Homarr is in light mode, so dark mode is never affected.
 
-### Language
-
-The theme only changes the look: the interface language is set in Homarr itself (your preferences), and the theme works with every language.
-
 ### Offline / self-hosted
 
 Don't want a CDN? Download <a href="theme.css">theme.css</a> and paste its **full content** into the Custom CSS box instead of the <code>@import</code> line.
@@ -82,6 +76,18 @@ Issues and pull requests are welcome &mdash; especially screenshots of widgets t
 
 This is an unofficial community theme, not affiliated with the Homarr project.
 
+## Credits
+
+Designed by [XatgXV](https://github.com/XatgXV), **featuring [Claude](https://claude.ai) by Anthropic** as the co-designer and CSS pair-programmer.
+
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## Version française
+
+**Homarr Glass** est un thème bleu « liquid glass » pour Homarr 2.x, avec un mode sombre et un mode clair complets.
+
+**Installation** : dans Homarr, *Gérer → Paramètres → Thème*, clique sur **CSS personnalisé**, colle la ligne <code>@import</code> ci-dessus, puis **Sauvegarder le thème**. Pour une version stable, remplace <code>@main</code> par <code>@v1.0.0</code>.
