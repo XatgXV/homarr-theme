@@ -243,3 +243,7 @@ html body [class*="custom-widget-form_form"] .mantine-Stack-root{gap:12px}
 html body [class*="custom-widget-form_form"] .mantine-Group-root>*,html body [class*="custom-widget-form_form"] .mantine-Stack-root>*{min-width:0}
 html body [class*="custom-widget-form_form"] p,html body [class*="custom-widget-form_form"] label,html body [class*="custom-widget-form_form"] span,html body [class*="custom-widget-form_form"] h2,html body [class*="custom-widget-form_form"] h3,html body [class*="custom-widget-form_form"] h4,html body [class*="custom-widget-form_form"] code{overflow-wrap:anywhere}
 html body [class*="custom-widget-form_form"] .mantine-Button-label{overflow-wrap:normal;white-space:nowrap}
+
+/* volet aperçu : la barre d'actions colle en haut du volet (plus de vide au-dessus) */
+html body [class*="custom-widget-form_previewPane"] [class*="actionBar"]{top:0!important;margin:0!important}
+html body [class*="custom-widget-form_previewPane"]{align-content:start!important;justify-content:flex-start!important}
