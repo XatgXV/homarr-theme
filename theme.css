@@ -256,3 +256,8 @@ html body .board-grid-item-content table.media-server-widget-table{width:100%!im
 html body .board-grid-item-content table.media-server-widget-table thead tr{border-radius:14px 14px 0 0!important;overflow:hidden}
 html body .board-grid-item-content table.media-server-widget-table thead th:first-child{border-top-left-radius:14px!important;padding-left:14px!important}
 html body .board-grid-item-content table.media-server-widget-table thead th:last-child{border-top-right-radius:14px!important;padding-right:14px!important}
+
+/* mode édition : le cadre blanc autour du bouton Modifier devient du verre bleu */
+html body div[class*="container-menu_bar"]{background:linear-gradient(150deg,rgba(31,134,214,.38),rgba(10,60,100,.5))!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;box-shadow:0 8px 22px -10px rgba(0,30,60,.7)!important;backdrop-filter:blur(14px) saturate(150%)!important;-webkit-backdrop-filter:blur(14px) saturate(150%)!important;color:#eaf7ff!important}
+html body div[class*="container-menu_bar"] *{color:#eaf7ff}
+html body div[class*="container-menu_anchor"]{background:transparent!important;border:0!important;box-shadow:none!important}
