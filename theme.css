@@ -134,3 +134,6 @@ img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:brightness(0) invert(1) 
 
 /* logo : silhouette blanche simple, sans halo (évite tout cadre visible) */
 img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:brightness(0) invert(1) drop-shadow(0 1px 1.5px rgba(0,60,100,.4))!important;overflow:visible!important;border-radius:0!important;background:none!important}
+
+/* panneau d'édition de tuile : fond opaque et lisible */
+[class*="widget-hover-overlay_panel"]{background:rgba(9,44,70,.97)!important;backdrop-filter:blur(24px) saturate(150%)!important;-webkit-backdrop-filter:blur(24px) saturate(150%)!important;border:1px solid rgba(255,255,255,.25)!important;border-radius:22px!important;color:#eaf7ff!important;box-shadow:0 24px 60px -16px rgba(0,15,30,.75)!important}
