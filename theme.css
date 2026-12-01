@@ -97,3 +97,4 @@ li.mantine-Paper-root>.mantine-Group-root{align-items:center!important}
 
 /* logo crabe Homarr en bleu */
 img[src*="/logo/logo"]{filter:hue-rotate(190deg) saturate(1.1)}
+img[src*="%2Flogo%2Flog"]{filter:hue-rotate(190deg) saturate(1.1)}
