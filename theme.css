@@ -94,3 +94,6 @@ body:not(:has(.board-grid-item-content)) :where(.mantine-Button-root,.mantine-Ac
 .mantine-AppShell-main .mantine-Fieldset-root:has(>.mantine-Slider-root)>.mantine-Fieldset-legend{padding:0 0 10px!important;font-weight:600;font-size:14px;color:#eaf7ff}
 li.mantine-Paper-root>.mantine-Group-root{align-items:center!important}
 @media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}*{transition:none!important}}
+
+/* logo crabe Homarr en bleu */
+img[src*="/logo/logo"]{filter:hue-rotate(190deg) saturate(1.1)}
