@@ -173,3 +173,10 @@ button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f
 /* titre des tuiles (ex. BLOC-NOTES) : pastille bleue verre, texte clair */
 [class*="widget-card-shell_title"]{background:linear-gradient(135deg,rgba(31,134,214,.85),rgba(56,160,232,.7))!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;box-shadow:0 2px 8px -3px rgba(0,40,80,.5)!important;backdrop-filter:blur(6px)}
 [class*="widget-card-shell_title"] .mantine-Badge-label,[class*="widget-card-shell_title"] span{color:#fff!important;background:transparent!important}
+
+/* accordéon "Avancé" : police du thème, texte centré verticalement, marge intérieure */
+.mantine-Accordion-control{font-family:inherit!important;font-weight:600!important;font-size:15px!important;padding:12px 20px!important;min-height:48px!important;display:flex!important;align-items:center!important;color:#eaf7ff!important;background:transparent!important}
+.mantine-Accordion-label,.mantine-Accordion-control *{font-family:inherit!important;padding:0!important;text-align:left}
+.mantine-Accordion-chevron{margin-inline-start:12px!important;color:#eaf7ff!important}
+.mantine-Accordion-item{border-radius:18px!important;overflow:hidden}
+.mantine-Accordion-content{padding:4px 20px 16px!important}
