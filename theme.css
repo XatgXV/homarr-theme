@@ -123,3 +123,8 @@ img[src*="%2Flogo%2Flog"]{filter:hue-rotate(190deg) saturate(1.1)}
 
 /* cartes internes (bordure blanche Homarr) */
 [class*="item_itemCard"]{border-color:transparent!important;box-shadow:none!important}
+
+/* barre latérale : tuiles de même taille */
+aside .board-grid-content-mount{top:9.5px!important;bottom:9.5px!important}
+/* logo Homarr : blanc brillant façon verre liquide */
+img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:grayscale(1) brightness(2.2) contrast(.9) drop-shadow(0 0 3px rgba(255,255,255,.85)) drop-shadow(0 3px 7px rgba(80,200,255,.65))}
