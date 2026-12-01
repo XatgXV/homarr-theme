@@ -247,3 +247,12 @@ html body [class*="custom-widget-form_form"] .mantine-Button-label{overflow-wrap
 /* volet aperçu : la barre d'actions colle en haut du volet (plus de vide au-dessus) */
 html body [class*="custom-widget-form_previewPane"] [class*="actionBar"]{top:0!important;margin:0!important}
 html body [class*="custom-widget-form_previewPane"]{align-content:start!important;justify-content:flex-start!important}
+
+/* widget flux Jellyfin / tableaux : barre de titre pleine largeur, coins arrondis alignés sur la tuile */
+html body .board-grid-item-content [class*="component_tableViewport"] .mantine-ScrollArea-viewport{padding:0!important}
+html body .board-grid-item-content [class*="component_tableViewport"] .mantine-ScrollArea-scrollbar{display:none!important}
+html body .board-grid-item-content [class*="component_tableViewport"] .mantine-ScrollArea-content{min-width:100%!important;width:100%!important}
+html body .board-grid-item-content table.media-server-widget-table{width:100%!important;min-width:100%!important;border-radius:14px 14px 0 0!important;overflow:hidden}
+html body .board-grid-item-content table.media-server-widget-table thead tr{border-radius:14px 14px 0 0!important;overflow:hidden}
+html body .board-grid-item-content table.media-server-widget-table thead th:first-child{border-top-left-radius:14px!important;padding-left:14px!important}
+html body .board-grid-item-content table.media-server-widget-table thead th:last-child{border-top-right-radius:14px!important;padding-right:14px!important}
