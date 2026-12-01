@@ -225,3 +225,21 @@ html body [class*="custom-widget-form_previewPane"] .mantine-Badge-root{backgrou
 html body div[class*="custom-widget-form_actionBar"][class*="custom-widget-form_actionBar"][class*="mantine-Paper-root"][class*="mantine-Paper-root"]{background-color:#0c3e63!important;background-image:linear-gradient(160deg,#10507a,#0a3454)!important;border:1px solid rgba(255,255,255,.3)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;opacity:1!important;z-index:20!important;box-shadow:0 16px 36px -14px rgba(0,12,28,.85)!important}
 html body div[class*="custom-widget-form_actionBar"][class*="custom-widget-form_actionBar"][class*="mantine-Paper-root"][class*="mantine-Paper-root"] *{background-image:none}
 html body div[class*="custom-widget-form_actionBar"][class*="custom-widget-form_actionBar"][class*="mantine-Paper-root"][class*="mantine-Paper-root"] button{z-index:1}
+
+/* création de widget : espacements cohérents, rien ne colle aux bords, texte qui ne déborde pas */
+html body [class*="custom-widget-form_form"] [class*="previewPane"]{padding:14px!important;gap:14px!important;box-sizing:border-box!important}
+html body [class*="custom-widget-form_form"] [class*="previewPane"] [class*="actionBar"]{padding:12px 16px!important}
+html body [class*="custom-widget-form_form"] [class*="previewPane"] .mantine-Tabs-list{padding:4px 6px!important;gap:4px!important}
+html body [class*="custom-widget-form_form"] [class*="previewCanvas"]{padding:14px!important}
+html body [class*="custom-widget-form_form"] [class*="previewPane"] .mantine-Card-root{padding:18px!important}
+html body [class*="custom-widget-form_form"] [class*="sectionNav"]{padding:8px 10px!important;gap:8px!important;overflow-x:auto}
+html body [class*="custom-widget-form_form"] [class*="sectionNav"]>*{padding-inline:12px!important;white-space:nowrap}
+html body [class*="custom-widget-form_form"] [class*="paneSwitcher"],html body [class*="custom-widget-form_form"] .mantine-SegmentedControl-root,html body [class*="custom-widget-form"] .mantine-SegmentedControl-root{padding:5px!important}
+html body [class*="custom-widget-form_form"] .mantine-SegmentedControl-label{padding:7px 14px!important}
+html body [class*="custom-widget-form_form"] [class*="configuration"],html body [class*="custom-widget-form_form"] [class*="workbench"]{gap:20px!important}
+html body [class*="custom-widget-form_form"] [class*="editorSection"]{padding:20px!important}
+html body [class*="custom-widget-form_form"] .mantine-Fieldset-root,html body [class*="custom-widget-form_form"] fieldset{padding:18px 16px 16px!important;margin-top:6px!important}
+html body [class*="custom-widget-form_form"] .mantine-Stack-root{gap:12px}
+html body [class*="custom-widget-form_form"] .mantine-Group-root>*,html body [class*="custom-widget-form_form"] .mantine-Stack-root>*{min-width:0}
+html body [class*="custom-widget-form_form"] p,html body [class*="custom-widget-form_form"] label,html body [class*="custom-widget-form_form"] span,html body [class*="custom-widget-form_form"] h2,html body [class*="custom-widget-form_form"] h3,html body [class*="custom-widget-form_form"] h4,html body [class*="custom-widget-form_form"] code{overflow-wrap:anywhere}
+html body [class*="custom-widget-form_form"] .mantine-Button-label{overflow-wrap:normal;white-space:nowrap}
