@@ -82,6 +82,10 @@ Les issues et pull requests sont les bienvenues, surtout les captures de widgets
 
 Thème communautaire non officiel, sans lien avec le projet Homarr.
 
+## Crédits
+
+Créé par [XatgXV](https://github.com/XatgXV), **featuring [Claude](https://claude.ai) d'Anthropic** comme co-designer et binôme de code CSS.
+
 ## Licence
 
 [MIT](LICENSE)
