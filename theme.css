@@ -128,3 +128,6 @@ img[src*="%2Flogo%2Flog"]{filter:hue-rotate(190deg) saturate(1.1)}
 aside .board-grid-content-mount{top:9.5px!important;bottom:9.5px!important}
 /* logo Homarr : blanc brillant façon verre liquide */
 img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:grayscale(1) brightness(2.2) contrast(.9) drop-shadow(0 0 3px rgba(255,255,255,.85)) drop-shadow(0 3px 7px rgba(80,200,255,.65))}
+
+/* logo : silhouette blanche, bords nets, reflet et halo */
+img[src*="%2Flogo%2Flog"],img[src*="/logo/logo"]{filter:brightness(0) invert(1) drop-shadow(0 -1px 0 rgba(255,255,255,.95)) drop-shadow(0 1.5px 1px rgba(0,70,120,.45)) drop-shadow(0 0 5px rgba(160,230,255,.8))}
