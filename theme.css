@@ -180,3 +180,10 @@ button[class*="container-menu_editButton"]{background:linear-gradient(135deg,#1f
 .mantine-Accordion-chevron{margin-inline-start:12px!important;color:#eaf7ff!important}
 .mantine-Accordion-item{border-radius:18px!important;overflow:hidden}
 .mantine-Accordion-content{padding:4px 20px 16px!important}
+
+/* panneau d'édition : libellés et descriptions sans bloc de couleur, champs bleu verre */
+[class*="panel_surface"] .mantine-InputWrapper-label,[class*="panel_surface"] .mantine-InputWrapper-description,[class*="panel_surface"] .mantine-InputWrapper-error,[class*="panel_surface"] .mantine-Input-section,[class*="panel_surface"] label,[class*="panel_surface"] p,[class*="panel_surface"] a,[class*="panel_surface"] .mantine-Text-root,[class*="panel_surface"] .mantine-Switch-label,[class*="panel_surface"] .mantine-Switch-description{background:transparent!important;box-shadow:none!important}
+[class*="panel_surface"] .mantine-InputWrapper-label{color:#eaf7ff!important}
+[class*="panel_surface"] .mantine-InputWrapper-description,[class*="panel_surface"] .mantine-Switch-description{color:rgba(234,247,255,.72)!important}
+[class*="panel_surface"] .mantine-InputWrapper-error,[class*="panel_surface"] a{color:#8fd0ff!important}
+[class*="panel_surface"] .mantine-Input-input,[class*="panel_surface"] .mantine-PillsInput-input,[class*="panel_surface"] .mantine-NumberInput-input,[class*="panel_surface"] .mantine-Select-input{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.22)!important;color:#eaf7ff!important}
