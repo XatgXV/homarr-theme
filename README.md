@@ -38,9 +38,9 @@
 
 3. Click **Save theme**. Done &mdash; reload the page.
 
-> **Tip &ndash; pin a version.** <code>@main</code> always follows the latest changes (jsDelivr may cache it for up to a few hours). For a stable, never-changing look, pin a release tag or a commit instead, e.g. <code>@v1.0.1</code> or <code>@&lt;commit-sha&gt;</code>.
+> **Tip &ndash; pin a version.** <code>@main</code> always follows the latest changes (jsDelivr may cache it for up to a few hours). For a stable, never-changing look, pin a release tag or a commit instead, e.g. <code>@v1.0.2</code> or <code>@&lt;commit-sha&gt;</code>.
 
-A minified build (same look, smaller file) is also available: <code>https://cdn.jsdelivr.net/gh/XatgXV/homarr-theme@v1.0.1/theme.min.css</code>
+A minified build (same look, smaller file) is also available: <code>https://cdn.jsdelivr.net/gh/XatgXV/homarr-theme@v1.0.2/theme.min.css</code>
 
 ### Recommended theme settings
 
