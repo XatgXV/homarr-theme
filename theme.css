@@ -1920,3 +1920,12 @@ html[data-mantine-color-scheme="light"] body .mantine-SegmentedControl-indicator
   background: rgba(244, 249, 253, 0.95);
   border: 1px solid rgba(40, 110, 170, 0.3);
 }
+
+
+/* Rails (left and right sidebars): use the full screen height.
+   Homarr scales the whole board to fit the window, which also shrinks the rails
+   to about half the screen and cuts off their content. */
+aside[class*="_client_gutter"] {
+  height: calc((100vh - 80px) * var(--board-canvas-inverse-scale, 1)) !important;
+  max-height: none !important;
+}
