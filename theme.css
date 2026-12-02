@@ -1929,3 +1929,16 @@ aside[class*="_client_gutter"] {
   height: calc((100vh - 80px) * var(--board-canvas-inverse-scale, 1)) !important;
   max-height: none !important;
 }
+
+/* Page background also on <html>: the scaled board can be taller than <body>,
+   which left a grey band at the bottom of the page when scrolling down. */
+html {
+  background-color: rgb(10, 53, 80) !important;
+  background-image: radial-gradient(1100px 700px at 12% 8%, rgba(56, 189, 248, 0.55), transparent 60%), radial-gradient(900px 700px at 88% 14%, rgba(20, 184, 166, 0.45), transparent 60%), radial-gradient(1000px 800px at 70% 92%, rgba(14, 116, 144, 0.6), transparent 60%), radial-gradient(800px 600px at 8% 88%, rgba(99, 102, 241, 0.35), transparent 60%) !important;
+  background-attachment: fixed !important;
+  background-repeat: no-repeat !important;
+}
+html[data-mantine-color-scheme="light"] {
+  background-color: rgb(180, 205, 225) !important;
+  background-image: radial-gradient(1000px 700px at 8% 4%, rgba(80, 150, 210, 0.38), transparent 62%), radial-gradient(900px 700px at 92% 10%, rgba(90, 170, 190, 0.28), transparent 62%), linear-gradient(rgb(195, 216, 234) 0%, rgb(168, 194, 217) 100%) !important;
+}
